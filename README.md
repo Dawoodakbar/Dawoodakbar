@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Dawood Akbar, iOS Developer. I build iOS apps that ship, and keep them fast after they do.">
+  <img src="assets/header.svg" width="100%" alt="Dawood Akbar, Full Stack Developer. I build the app, the API behind it, and the database under both.">
 </p>
 
 <p align="center">
@@ -7,16 +7,47 @@
   <a href="https://dawoodakbar.github.io/Dawood_Akbar_iOS_Developer_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-f5a524?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Resume PDF"></a>
   <a href="https://linkedin.com/in/dawood-akbar"><img src="https://img.shields.io/badge/LinkedIn-dawood--akbar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:dawoodakbar806@gmail.com"><img src="https://img.shields.io/badge/Email-dawoodakbar806%40gmail.com-1f2a4d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open_to-iOS_roles-34d399?style=for-the-badge" alt="Open to iOS roles">
+  <img src="https://img.shields.io/badge/Open_to-Full_stack_and_iOS_roles-34d399?style=for-the-badge" alt="Open to full stack and iOS roles">
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="5 apps live on the App Store, 7 client apps worked on, 4 languages shipped including right-to-left, 97 tests in FitTracker">
+  <img src="assets/stats.svg" width="100%" alt="5 apps live on the App Store, 7 client apps worked on, 2 back ends in Node.js and Vapor, over 1,150 tests in BookEasy and FitTracker">
 </p>
 
-I build and maintain production iOS apps in Swift with **UIKit** and **SwiftUI**. My work covers feature development, push notifications, payments, Bluetooth devices, offline storage, and the part that rarely shows in screenshots: finding the leak, the race, or the slow screen in a codebase someone else started.
+I started in iOS, where I build and maintain production apps in Swift with **UIKit** and **SwiftUI**. Now I build the whole product: apps for iPhone, Apple Watch and Android, REST APIs in **Node.js** and **Vapor**, and the **PostgreSQL** databases behind them.
 
-## Production work
+## Full stack projects
+
+### [BookEasy](https://github.com/Dawoodakbar/bookeasy)
+
+<p align="center">
+  <img src="assets/bookeasy.svg" width="100%" alt="BookEasy: a Flutter app, a Node.js API, a PostgreSQL database and an email job">
+</p>
+
+<p align="center">
+  <img src="assets/bookeasy-screens.png" width="100%" alt="BookEasy screens: find a dentist and choose a time on iPhone, owner calendar and stats on Android">
+</p>
+
+- **App:** Flutter and Dart, one code base for iOS, Android and the web, with Apple's real Liquid Glass on iOS 26 and newer
+- **API:** Node.js, TypeScript and Express, with JWT login, Argon2 password hashing, checked input and rate limits
+- **Database:** PostgreSQL with hand-written SQL and migrations. An exclusion constraint makes double bookings impossible, even when two people tap at the same moment
+- **Emails:** a background job sends confirmations, changes and reminders
+
+### [FitTracker](https://github.com/Dawoodakbar/FitTracker)
+
+<p align="center">
+  <img src="assets/fittracker.svg" width="100%" alt="FitTracker: Clean Architecture layers with dependencies pointing inward to Domain">
+</p>
+
+<p align="center">
+  <img src="assets/fittracker-screens.png" width="100%" alt="FitTracker as an iPhone app, a Home Screen widget, a training plan and an Apple Watch app">
+</p>
+
+- **iPhone:** SwiftUI and Swift 6, Core Data behind repository protocols, and a CoreBluetooth heart-rate parser
+- **Apple Watch and widgets** ([branch](https://github.com/Dawoodakbar/FitTracker/tree/feature/widgets-watch)): a watchOS app fed by WatchConnectivity, plus WidgetKit widgets for the Home Screen, Lock Screen and watch face
+- **API:** Vapor and Fluent with PostgreSQL in Docker, short-lived JWT access tokens and single-use refresh tokens. Connecting the app to it is the next step
+
+## Production iOS work
 
 Client apps at [MLBench](https://github.com/MLBenchPvtLtd). The source is private; the cards describe my own work on each.
 
@@ -41,14 +72,6 @@ Real commits from Fikar. Memory leaks, data races and duplicated code, found and
   <img src="assets/commits.svg" width="100%" alt="Fikar commit log showing memory, threading and refactoring fixes">
 </p>
 
-## How I build from scratch
-
-<p align="center">
-  <img src="assets/fittracker.svg" width="100%" alt="FitTracker: Clean Architecture layers with dependencies pointing inward to Domain">
-</p>
-
-Ten Swift Package modules, Core Data behind repository protocols, a CoreBluetooth heart-rate parser, and a Vapor and PostgreSQL back end with JWT authentication.
-
 ## More apps
 
 | App | Where | What I did |
@@ -71,10 +94,13 @@ Ten Swift Package modules, Core Data behind repository protocols, a CoreBluetoot
 ## Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=swift,xcode,git,github,firebase,postgres,docker,vscode&theme=dark" alt="Swift, Xcode, Git, GitHub, Firebase, PostgreSQL, Docker, VS Code">
+  <img src="https://skillicons.dev/icons?i=swift,dart,flutter,nodejs,ts,express,postgres,docker,firebase,xcode,git,github&theme=dark" alt="Swift, Dart, Flutter, Node.js, TypeScript, Express, PostgreSQL, Docker, Firebase, Xcode, Git, GitHub">
 </p>
 
-**iOS** Swift · UIKit · SwiftUI · Combine · Core Data · SwiftData · Core Animation · Core Graphics · CoreBluetooth · Core Image · StoreKit 2 · WidgetKit  
+**Apple platforms** Swift · UIKit · SwiftUI · watchOS · WidgetKit · WatchConnectivity · Combine · Core Data · SwiftData · Core Animation · Core Graphics · CoreBluetooth · Core Image · StoreKit 2  
+**Cross-platform** Flutter · Dart · iOS, Android and web from one code base  
+**Back end** Node.js · TypeScript · Express · Vapor · Fluent · REST APIs · JWT · background jobs  
+**Databases** PostgreSQL · SQL · migrations · constraints and transactions · SQLite  
 **Concurrency** async/await · actors · GCD · cancellable tasks · leak, retain-cycle and data-race fixes  
 **Integrations** Firebase Cloud Messaging · Firebase Auth and Firestore · Apple Pay · Sign in with Apple · Google Sign-In · Socket.IO  
-**Quality** MVVM · Clean Architecture · Coordinator · dependency injection · XCUITest · Swift Testing · SwiftLint
+**Quality** MVVM · Clean Architecture · Coordinator · dependency injection · XCUITest · Swift Testing · Vitest · Flutter tests · SwiftLint

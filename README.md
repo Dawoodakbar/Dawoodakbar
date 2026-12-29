@@ -40,7 +40,7 @@ I started in iOS, where I build and maintain production apps in Swift with **UIK
 </p>
 
 <p align="center">
-  <img src="assets/fittracker-screens.png" width="100%" alt="FitTracker as an iPhone app, a Home Screen widget, a training plan and an Apple Watch app">
+  <img src="assets/fittracker-app-and-watch.png" width="100%" alt="FitTracker as an iPhone app, a Home Screen widget, a training plan and an Apple Watch app">
 </p>
 
 - **iPhone:** SwiftUI and Swift 6, Core Data behind repository protocols, and a CoreBluetooth heart-rate parser

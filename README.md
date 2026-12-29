@@ -44,7 +44,7 @@ I started in iOS, where I build and maintain production apps in Swift with **UIK
 </p>
 
 - **iPhone:** SwiftUI and Swift 6, Core Data behind repository protocols, and a CoreBluetooth heart-rate parser
-- **Apple Watch and widgets** ([branch](https://github.com/Dawoodakbar/FitTracker/tree/feature/widgets-watch)): a watchOS app fed by WatchConnectivity, plus WidgetKit widgets for the Home Screen, Lock Screen and watch face
+- **[Apple Watch](https://github.com/Dawoodakbar/FitTracker/tree/main/FitTrackerWatch) and [widgets](https://github.com/Dawoodakbar/FitTracker/tree/main/FitTrackerWidget):** a watchOS app fed by WatchConnectivity, plus WidgetKit widgets for the Home Screen, Lock Screen and watch face
 - **API:** Vapor and Fluent with PostgreSQL in Docker, short-lived JWT access tokens and single-use refresh tokens. Connecting the app to it is the next step
 
 ## Production iOS work

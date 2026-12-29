@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Dawood Akbar, Full Stack Developer. I build the app, the API behind it, and the database under both.">
+  <img src="assets/header-full-stack.svg" width="100%" alt="Dawood Akbar, Full Stack Developer. I build the app, the API behind it, and the database under both.">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="100%" alt="5 apps live on the App Store, 7 client apps worked on, 2 back ends in Node.js and Vapor, over 1,150 tests in BookEasy and FitTracker">
+  <img src="assets/stats-full-stack.svg" width="100%" alt="5 apps live on the App Store, 7 client apps worked on, 2 back ends in Node.js and Vapor, over 1,150 tests in BookEasy and FitTracker">
 </p>
 
 I started in iOS, where I build and maintain production apps in Swift with **UIKit** and **SwiftUI**. Now I build the whole product: apps for iPhone, Apple Watch and Android, REST APIs in **Node.js** and **Vapor**, and the **PostgreSQL** databases behind them.
@@ -36,7 +36,7 @@ I started in iOS, where I build and maintain production apps in Swift with **UIK
 ### [FitTracker](https://github.com/Dawoodakbar/FitTracker)
 
 <p align="center">
-  <img src="assets/fittracker.svg" width="100%" alt="FitTracker: Clean Architecture layers with dependencies pointing inward to Domain">
+  <img src="assets/fittracker-overview.svg" width="100%" alt="FitTracker: Clean Architecture layers with dependencies pointing inward to Domain">
 </p>
 
 <p align="center">
